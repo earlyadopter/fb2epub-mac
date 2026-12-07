@@ -27,8 +27,8 @@ make cli      # command-line converter: fb2epub [-o out.epub] book.fb2 …
 make release  # Developer ID–signed, notarized DMG (one-time setup: see scripts/release.sh)
 ```
 
-A build you make yourself is signed ad hoc. That is fine on your own Mac; to run it on another Mac,
-right-click the app and choose Open the first time.
+A build you make yourself is signed ad hoc. That is fine on your own Mac; on another Mac,
+macOS blocks it until you allow it in System Settings ▸ Privacy & Security ▸ Open Anyway.
 
 See [planning/spec.md](planning/spec.md) for the full specification.
 

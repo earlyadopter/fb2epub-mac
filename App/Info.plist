@@ -11,7 +11,7 @@
 	<key>CFBundleExecutable</key>
 	<string>FB2ToEPUB</string>
 	<key>CFBundleIdentifier</key>
-	<string>dev.bookatlas.fb2epub</string>
+	<string>com.earlyadopterlabs.fb2epub</string>
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundlePackageType</key>

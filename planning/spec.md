@@ -129,7 +129,7 @@ Folders that are dropped are searched **recursively, including all subfolders**,
   - Default (`make app`): **ad-hoc signed and built locally**. An app you build yourself has no quarantine flag, so Gatekeeper lets it run on this Mac. Cost: $0.
   - Releases (`make release`, `scripts/release.sh`): the app is signed with **Developer ID Application** (hardened runtime, secure timestamp) and packed into a DMG, which is signed, notarized with `notarytool` and stapled. The ticket is stapled, so first launch works offline. The script never changes the keychain: the certificate is created in Xcode and the notary credentials are stored once with `notarytool store-credentials`, both by the owner.
   - If the developer membership lapses, copies already downloaded keep working; only new signed releases stop. Only a certificate revocation by Apple blocks new installs ([renewal](https://developer.apple.com/support/renewal/), [certificates](https://developer.apple.com/support/certificates/)).
-- Bundle id `dev.bookatlas.fb2epub`; license MIT.
+- Bundle id `com.earlyadopterlabs.fb2epub`; license MIT.
 
 ## 6. Testing and acceptance
 
@@ -176,7 +176,7 @@ Folders that are dropped are searched **recursively, including all subfolders**,
 | Xcode, Swift toolchain | free | already installed | $0 |
 | epubcheck (dev only) | free (Homebrew) | already installed | $0 |
 | Code signing | ad-hoc is free | local use | $0 |
-| Apple Developer Program | $99/yr | already paid for another app (BookAtlas) | $0 extra |
+| Apple Developer Program | $99/yr | existing membership | $0 extra |
 | GitHub repo + Actions CI | free for public repos | a few short runs per push | $0 |
 
 Expected total: **$0/month** (open source, public repo). No metered quotas exist, and there is nothing to set alerts on.

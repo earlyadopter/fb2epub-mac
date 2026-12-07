@@ -6,7 +6,7 @@ Spec: [planning/spec.md](planning/spec.md)
 - [x] Existing `Book.epub`: **replace** it (decided 2026-12-03)
 - [x] Distribution: personal use now (ad-hoc signed, $0); may be released for free or open-sourced later (decided 2026-12-03)
 - [x] UI language: English only (decided 2026-12-03)
-- [x] Open source: MIT license, bundle id `dev.bookatlas.fb2epub` (decided 2026-12-03)
+- [x] Open source: MIT license, bundle id `com.earlyadopterlabs.fb2epub` (decided 2026-12-07)
 - [ ] Human (optional): the old app's name or location, so its output can be compared with the new app's.
 
 ## M1 — Core converter (CLI)
@@ -38,4 +38,6 @@ Spec: [planning/spec.md](planning/spec.md)
 - [x] GitHub repo: public `fb2epub-mac` (approved 2026-12-07)
 - [x] CI is green on `macos-latest` after the first push (2026-12-07)
 - [ ] Next: once `make release` works, publish the DMG as a GitHub release and restore the download instructions in README
+- [ ] Decide before v1.0: support macOS 14+ and Intel (a test build compiles for both), or stay macOS 27 + Apple Silicon only
+- [ ] earlyadopterlabs.com: paragraph on /projects, optional details page with screenshots, download link to the GitHub release (not the App Store)
 - [ ] README screenshots; epubcheck in CI
