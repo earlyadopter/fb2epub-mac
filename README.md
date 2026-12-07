@@ -9,6 +9,22 @@ next to its `Book.fb2`, subfolders included.
 - Output passes [EPUBCheck](https://www.w3.org/publishing/epubcheck/) with no errors
 - No third-party dependencies, no network access
 
+## Why this exists
+
+For years I converted my FB2 books with [Fb2Epub for Mac](https://fb2epub.macupdate.com/): drop a
+book on a small window, get an EPUB. It was last updated in 2016 and is built for Intel Macs only.
+On macOS 27 it no longer opens for me; macOS just warns that version 28 won't support it.
+
+FB2 is a common e-book format, especially for Russian-language books, but Apple Books can't open it.
+This app brings back the same simple drop-and-convert workflow as a native Apple Silicon app.
+
+It targets current macOS only: macOS 27 and later, with no Intel version and no support for older
+systems. It uses only Apple's built-in frameworks, so there is less to break with each new macOS,
+and it's open source, so anyone can fix or update it.
+
+This is an independent project written from scratch. It shares no code with Fb2Epub and is not
+affiliated with its developer.
+
 ## Install
 
 There is no ready-made download yet; a signed and notarized `.dmg` is planned. For now, build it
