@@ -4,7 +4,7 @@ Status: v1 implemented (2026-12-03). Decisions: replace existing EPUBs; personal
 
 ## 1. Problem
 
-A converter app from 2016 no longer launches on macOS 27. It is [Fb2Epub for Mac](https://fb2epub.macupdate.com/) 1.10, listed as Intel 64-bit and last updated in June 2016. The likely cause is that it needs Rosetta 2, which Apple is phasing out after macOS 27 (this matches the "macOS 28 won't open it" warning). The exact cause is **unverified** because the old app wasn't found on this machine. Its job is still needed: turn `.fb2` e-books into `.epub` so they open in Apple Books and other readers. FB2 is common for Russian-language books.
+A converter app from 2016 no longer launches on macOS 27. It is [Fb2Epub for Mac](https://fb2epub.macupdate.com/) 1.10, listed as Intel 64-bit and last updated in June 2016. The installed copy is x86_64 only, so it needs Rosetta 2, which Apple is phasing out after macOS 27 (this matches the "macOS 28 won't open it" warning). Why it already fails to open on 27 is **unverified**: Rosetta is installed and works on this Mac, and the app's signature verifies. Its job is still needed: turn `.fb2` e-books into `.epub` so they open in Apple Books and other readers. FB2 is common for Russian-language books.
 
 ## 2. Goals / non-goals
 
