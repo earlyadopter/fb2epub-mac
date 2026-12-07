@@ -11,8 +11,8 @@ next to its `Book.fb2`, subfolders included.
 
 ## Install
 
-Download the latest `.dmg` from Releases, open it and drag **FB2 to EPUB** to Applications.
-Releases are signed with a Developer ID and notarized by Apple, so the app opens without warnings.
+There is no ready-made download yet; a signed and notarized `.dmg` is planned. For now, build it
+yourself: `make install` builds the app and copies it to Applications.
 
 ## Build
 

@@ -36,5 +36,6 @@ Spec: [planning/spec.md](planning/spec.md)
 - [ ] Human: run `make release` and confirm the DMG opens on another Mac (or a fresh user) with no warning
 - [x] License (MIT) + README install/license sections + GitHub Actions CI (`swift test`)
 - [x] GitHub repo: public `fb2epub-mac` (approved 2026-12-07)
-- [ ] Next: after the first push, check CI is green; `macos-latest` may not have the macOS 27 SDK yet
+- [x] CI is green on `macos-latest` after the first push (2026-12-07)
+- [ ] Next: once `make release` works, publish the DMG as a GitHub release and restore the download instructions in README
 - [ ] README screenshots; epubcheck in CI
