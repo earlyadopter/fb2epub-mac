@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink"><description><title-info><book-title>Bad images</book-title><lang>en</lang>
+<coverpage><image l:href="#junk"/></coverpage></title-info></description>
+<body><section><p>Text survives.</p><image l:href="#text"/></section></body>
+<binary id="junk" content-type="image/jpeg">!!!!</binary>
+<binary id="text" content-type="image/png">dGhpcyBpcyBub3QgYW4gaW1hZ2U=</binary>
+</FictionBook>

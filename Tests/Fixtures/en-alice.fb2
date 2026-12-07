@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+<description>
+ <title-info>
+  <author><first-name>Lewis</first-name><last-name>Carroll</last-name></author>
+  <book-title>Alice (sample)</book-title>
+  <lang>en</lang>
+ </title-info>
+ <publish-info><publisher>Macmillan</publisher><year>1865</year></publish-info>
+</description>
+<body>
+ <section>
+  <p>Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do: once or twice she had peeped into the book her sister was reading, but it had no pictures or conversations in it, ‘and what is the use of a book,’ thought Alice ‘without pictures or conversations?’</p>
+  <section><p>An untitled nested section.</p></section>
+ </section>
+ <section>
+  <title><p>Formatting</p></title>
+  <subtitle>A subtitle</subtitle>
+  <p>H<sub>2</sub>O, E = mc<sup>2</sup>, <strikethrough>struck</strikethrough>, <code>code()</code>, <style name="x">styled</style>, an inline <image l:href="#dot"/> image, and <a l:href="https://www.gutenberg.org/ebooks/11">a link</a>.</p>
+  <table>
+   <tr><th>Name</th><th>Role</th></tr>
+   <tr><td>Alice</td><td>Heroine</td></tr>
+   <tr><td colspan="2">The White Rabbit</td></tr>
+  </table>
+  <p>Ampersand &amp; less-than &lt; greater-than &gt; quotes "double" 'single'.</p>
+ </section>
+</body>
+<binary id="dot" content-type="image/png">iVBORw0KGgoAAAANSUhEUgAAAAQAAAAECAIAAAAmkwkpAAAADElEQVR4nGNgIB0AAAA0AAF2Xq7D
+AAAAAElFTkSuQmCC
+</binary>
+</FictionBook>

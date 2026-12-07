@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink">
+<description>
+ <title-info>
+  <author><first-name>Тарас</first-name><last-name>Шевченко</last-name></author>
+  <book-title>Заповіт і різні мови</book-title>
+  <lang>uk</lang>
+ </title-info>
+</description>
+<body>
+ <section>
+  <title><p>Заповіт</p></title>
+  <poem><stanza>
+   <v>Як умру, то поховайте</v>
+   <v>Мене на могилі,</v>
+   <v>Серед степу широкого,</v>
+   <v>На Вкраїні милій,</v>
+  </stanza></poem>
+  <p>Ґанок, їжак, єнот, іній.</p>
+ </section>
+ <section>
+  <title><p>Ἑλληνικά · 中文 · Emoji</p></title>
+  <p>Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν.</p>
+  <p>學而時習之，不亦說乎？</p>
+  <p>Decomposed: й vs precomposed: й. Astral: 📚 𝔘𝔫𝔦𝔠𝔬𝔡𝔢.</p>
+ </section>
+</body>
+</FictionBook>

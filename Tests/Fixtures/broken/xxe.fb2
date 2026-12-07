@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE FictionBook [<!ENTITY xxe SYSTEM "file:///etc/hosts">]>
+<FictionBook xmlns="http://www.gribuser.ru/xml/fictionbook/2.0" xmlns:l="http://www.w3.org/1999/xlink"><description><title-info><book-title>XXE</book-title><lang>en</lang></title-info></description>
+<body><section><p>Before &xxe; after.</p></section></body></FictionBook>
