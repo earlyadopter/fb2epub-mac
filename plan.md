@@ -32,7 +32,9 @@ Spec: [planning/spec.md](planning/spec.md)
 
 ## Later (release)
 - [x] Developer ID signing + notarization: `make release` → signed, notarized, stapled DMG in `build/release/` (dry run `SIGN_ID=- NOTARIZE=0 make release` tested)
-- [ ] Human: create a **Developer ID Application** certificate (Xcode ▸ Settings ▸ Accounts ▸ Manage Certificates ▸ +; the keychain only has Apple Development + Apple Distribution), then `xcrun notarytool store-credentials fb2epub-notary --apple-id <Apple ID> --team-id TXUX9P4HQS` with an app-specific password
+- [x] Developer ID Application certificate installed (2026-12-08). Made via openssl CSR + web portal because Xcode showed role "Admin" and Certificate Assistant failed ("item could not be found in the keychain"). Backup: `~/Documents/apple-signing/fb2epub-developer-id/fb2epub-developer-id.p12`, password in the Passwords app. `NOTARIZE=0 make release` signs app + DMG with it (spctl: "Unnotarized Developer ID", as expected)
+- [ ] Human: renew the Developer ID certificate before it **expires 2028-01-07** (only needed to sign new releases; installed copies keep working)
+- [ ] Human: app-specific password (account.apple.com ▸ Sign-In and Security ▸ App-Specific Passwords), then `xcrun notarytool store-credentials fb2epub-notary --apple-id <Apple ID> --team-id TXUX9P4HQS` (it prompts for the password)
 - [ ] Human: run `make release` and confirm the DMG opens on another Mac (or a fresh user) with no warning
 - [x] License (MIT) + README install/license sections + GitHub Actions CI (`swift test`)
 - [x] GitHub repo: public `fb2epub-mac` (approved 2026-12-07)
