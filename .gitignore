@@ -4,3 +4,4 @@ build/
 *.epub
 .DS_Store
 .claude/
+*.local.md
