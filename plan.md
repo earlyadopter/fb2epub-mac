@@ -42,5 +42,6 @@ Spec: [planning/spec.md](planning/spec.md)
 - [x] CI is green on `macos-latest` after the first push (2026-12-07)
 - [x] v1.0 published on GitHub Releases; README links to /releases/latest (2026-12-08)
 - [x] Supported systems: macOS 27+ on Apple Silicon only; no Intel, no older macOS (decided 2026-12-07)
-- [ ] earlyadopterlabs.com: paragraph on /projects, optional details page with screenshots, download link to the GitHub release (not the App Store)
+- [x] earlyadopterlabs.com/projects: FB2 to EPUB card with download link, live 2026-12-08
+- [ ] Optional: details page on earlyadopterlabs.com with screenshots (needs an app icon + screenshots first)
 - [ ] README screenshots; epubcheck in CI
