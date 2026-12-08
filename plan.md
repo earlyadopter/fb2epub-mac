@@ -36,11 +36,11 @@ Spec: [planning/spec.md](planning/spec.md)
 - [ ] Human: renew the Developer ID certificate before it **expires 2028-01-07** (only needed to sign new releases; installed copies keep working)
 - [x] Notary credentials stored as keychain profile `fb2epub-notary` (2026-12-08)
 - [x] `make release` → `FB2-to-EPUB-1.0-430d960.dmg` notarized in 42 s, stapled; spctl: "accepted, source=Notarized Developer ID" for the DMG and the app inside (2026-12-08)
-- [ ] Human: download the DMG from the **draft** GitHub release v1.0 in a browser, install, open, convert a book; then say "publish"
+- [x] Draft v1.0 downloaded in a browser, installed, opened and used by the owner; published (2026-12-08)
 - [x] License (MIT) + README install/license sections + GitHub Actions CI (`swift test`)
 - [x] GitHub repo: public `fb2epub-mac` (approved 2026-12-07)
 - [x] CI is green on `macos-latest` after the first push (2026-12-07)
-- [ ] Next: once `make release` works, publish the DMG as a GitHub release and restore the download instructions in README
+- [x] v1.0 published on GitHub Releases; README links to /releases/latest (2026-12-08)
 - [x] Supported systems: macOS 27+ on Apple Silicon only; no Intel, no older macOS (decided 2026-12-07)
 - [ ] earlyadopterlabs.com: paragraph on /projects, optional details page with screenshots, download link to the GitHub release (not the App Store)
 - [ ] README screenshots; epubcheck in CI

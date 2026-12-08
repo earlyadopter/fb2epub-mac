@@ -27,8 +27,9 @@ affiliated with its developer.
 
 ## Install
 
-There is no ready-made download yet; a signed and notarized `.dmg` is planned. For now, build it
-yourself: `make install` builds the app and copies it to Applications.
+**[Download the latest version](https://github.com/earlyadopter/fb2epub-mac/releases/latest)** (requires macOS 27 or later
+on Apple Silicon). Open the `.dmg` and drag **FB2 to EPUB** to Applications. Releases are signed with
+a Developer ID and notarized by Apple, so the app opens without security warnings.
 
 ## Build
 
